@@ -1,0 +1,21 @@
+# Fichiers temporaires
+*.tmp
+*.swp
+*.bak
+*~
+.DS_Store
+
+# Logs locaux
+*.log
+
+# Variables d'environnement potentiellement sensibles
+.env
+.env.*
+
+# Sorties d'éditeurs
+.vscode/
+.idea/
+
+# Caches divers
+__pycache__/
+*.pyc
